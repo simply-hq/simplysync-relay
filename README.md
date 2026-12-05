@@ -7,8 +7,9 @@ server-administration experience.
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/simply-hq/simplysync-relay/tree/main/apps/relay-cloudflare)
 
 Cloudflare creates the Worker, D1 database, and R2 bucket and gives you a public
-`https://…workers.dev` address. Add that address under **Simply Finance →
-Settings → Sync Relays**.
+`https://…workers.dev` address. On iPhone or iPad, open **Simply Finance → Settings → Sync**.
+If **Sync via** is set to **iCloud**, select **SimplySync**. Open **Relays**,
+paste the full HTTPS address under **Custom relays**, and tap **Add**.
 
 ## Ask an AI agent
 
@@ -34,8 +35,8 @@ The template adds request and write rate limits, size caps, a global owner cap,
 per-owner storage quotas, blob hash verification, and a read-only kill switch.
 Cloudflare's managed DDoS protection applies automatically.
 
-Keep the built-in relay enabled until you have verified a real two-device sync
-and restore through your new relay.
+If your wallet already uses the built-in relay, keep it enabled until you
+verify a change and a restore on a second device through your new relay.
 
 ## Development
 

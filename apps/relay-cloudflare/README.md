@@ -31,7 +31,10 @@ No terminal, domain, VPS, or networking setup is required:
 3. Keep the suggested names and select **Deploy**. Cloudflare creates the
    Worker, D1 database, and R2 bucket and applies the database migrations.
 4. Copy the resulting `https://…workers.dev` URL.
-5. In Simply Finance, open **Settings → Sync Relays → Add Relay** and paste it.
+5. On iPhone or iPad, open **Simply Finance → Settings → Sync**. If **Sync via**
+   is set to **iCloud**, select **SimplySync**.
+6. Open **Relays**, paste the full HTTPS address under **Custom relays**, and tap
+   **Add**.
 
 The `workers.dev` URL can stay public. Knowing it does not reveal your finances
 or let someone write to your owner: payloads are encrypted on-device and each
